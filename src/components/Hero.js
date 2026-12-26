@@ -1,9 +1,13 @@
-import React from 'react';
+import React, { useCallback, useState } from 'react';
 import { Typewriter } from 'react-simple-typewriter';
 import Lottie from "lottie-react"; 
 import codingAnimation from "../space_boy_developer.json";
+import ResumeModal from './ResumeModal';
 
 const Hero = () => {
+  const [isResumeOpen, setIsResumeOpen] = useState(false);
+  const closeResumeModal = useCallback(() => setIsResumeOpen(false), []);
+
   return (
     <section id="home" className="container py-5 mt-5">
       <div className="row align-items-center">
@@ -19,7 +23,10 @@ const Hero = () => {
             I am a{' '}
             <span style={{ color: '#00d2ff', fontWeight: 'bold' }}>
               <Typewriter
-                words={['Python Full Stack Developer', 'Django Specialist', 'React.js Developer']}
+                words={[
+                  'Mobile Application Developer (React Native)',
+                  'Python Full Stack Developer',
+                ]}
                 loop={true}
                 cursor
                 cursorStyle='|'
@@ -31,12 +38,18 @@ const Hero = () => {
           </h3>
 
          <p className="text-light opacity-50 mt-4 lead" style={{ maxWidth: '600px' }}>
-           Result-oriented developer based in Tirupur. I architect secure, scalable web solutions using Django & React.
+           Building scalable cross-platform mobile apps (Android & iOS) and full-stack web solutions with React Native, React.js, Python & Django.
          </p>
 
-          <div className="mt-4">
-            <a href="#contact" className="btn btn-primary btn-lg me-3 shadow">Hire Me</a>
-            <a href="Ajay_Resume.pdf" download="Ajay_Resume.pdf" className="btn btn-outline-light btn-lg shadow"> Download Resume <i className="bi bi-download ms-2"></i></a>
+          <div className="mt-4 d-flex flex-column flex-sm-row gap-3">
+            <a href="#projects" className="btn btn-primary btn-lg shadow">View Projects</a>
+            <button
+              type="button"
+              onClick={() => setIsResumeOpen(true)}
+              className="btn btn-outline-light btn-lg shadow"
+            >
+              View Resume <i className="bi bi-file-earmark-pdf ms-2"></i>
+            </button>
           </div>
         </div>
 
@@ -50,6 +63,8 @@ const Hero = () => {
         </div>
 
       </div>
+
+      <ResumeModal isOpen={isResumeOpen} onClose={closeResumeModal} />
     </section>
   );
 };

@@ -27,7 +27,7 @@ const Contact = () => {
           form.current.reset();
       }, (error) => {
           toast.update(toastId, { render: "Failed to send message. ❌", type: "error", isLoading: false, autoClose: 3000 });
-          console.log(error.text);
+          console.error("EmailJS send failed:", error);
       });
   };
 
@@ -42,13 +42,12 @@ const Contact = () => {
           
           <h3 className="fw-bold text-primary mb-3">Get in Touch</h3>
           <p className="text-light opacity-75 mb-4">
-            I am available for freelance work or full-time opportunities. 
-            Connect with me via email or social media.
+            I am open to full-time Mobile Application Developer (React Native) and Python Full Stack roles. Let&apos;s connect!
           </p>
 
 
           <a 
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=ajayajay2005vi@gmail.com"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=ajay.me4783@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
             className="text-decoration-none"
@@ -56,7 +55,7 @@ const Contact = () => {
           >
             <div className="d-flex align-items-center mb-3">
               <i className="bi bi-envelope-fill fs-4 text-primary me-3"></i>
-              <span className="text-light">ajayajay2005vi@gmail.com</span>
+              <span className="text-light">ajay.me4783@gmail.com</span>
             </div>
           </a>
     

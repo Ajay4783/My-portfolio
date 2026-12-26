@@ -16,8 +16,79 @@ const Projects = () => {
       
       <div className="row justify-content-center mx-auto" style={{ maxWidth: '1400px' }}>
         
-        {/* 3. col-12 சேர்க்கப்பட்டுள்ளது (மொபைல் டிஸ்ப்ளேக்காக) */}
-        <div className="col-12 col-md-6 col-lg-4 mb-4" data-aos="fade-up">
+        <div className="col-12 col-md-6 col-lg-5 mb-4" data-aos="fade-up">
+          <Tilt perspective={1000} scale={1.05} transitionSpeed={1000} className="h-100">
+            <div className="card shadow-lg border-0 h-100" style={{ background: 'rgba(255, 255, 255, 0.05)', backdropFilter: 'blur(5px)' }}>
+              <img
+                src="/ruralfix.png"
+                className="card-img-top"
+                alt="Rural Fix mobile app screens"
+                style={{ height: '220px', objectFit: 'cover' }}
+              />
+              <div className="card-body d-flex flex-column">
+                <h5 className="card-title fw-bold text-light">Rural Fix</h5>
+                <p className="card-text text-light opacity-75 small">
+                  Cross-platform mobile app built with <strong>React Native CLI</strong> for local service booking and
+                  management. Integrated REST APIs, Firebase push notifications (FCM), and handled Play Store / App Store deployment.
+                </p>
+                <div className="mb-4 d-flex flex-wrap gap-1">
+                  <span className="badge bg-info text-dark">React Native</span>
+                  <span className="badge bg-primary">TypeScript</span>
+                  <span className="badge bg-success">REST APIs</span>
+                  <span className="badge bg-dark border border-light">Firebase</span>
+                </div>
+                <div className="d-flex gap-2 mt-auto">
+                  <a
+                    href="https://play.google.com/store/apps/details?id=com.rurulfix"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-primary btn-sm"
+                  >
+                    <i className="bi bi-google-play me-2"></i>View on Play Store
+                  </a>
+                </div>
+              </div>
+            </div>
+          </Tilt>
+        </div>
+
+        <div className="col-12 col-md-6 col-lg-5 mb-4" data-aos="fade-up" data-aos-delay="100">
+          <Tilt perspective={1000} scale={1.05} transitionSpeed={1000} className="h-100">
+            <div className="card shadow-lg border-0 h-100" style={{ background: 'rgba(255, 255, 255, 0.05)', backdropFilter: 'blur(5px)' }}>
+              <img
+                src="/nimmathi.png"
+                className="card-img-top"
+                alt="Nimmathi mobile app screens"
+                style={{ height: '220px', objectFit: 'cover' }}
+              />
+              <div className="card-body d-flex flex-column">
+                <h5 className="card-title fw-bold text-light">Nimmathi</h5>
+                <p className="card-text text-light opacity-75 small">
+                  Cross-platform mobile application built with <strong>React Native CLI</strong> featuring real-time updates,
+                  smooth UI animations, online/offline state toggles, and REST API integration.
+                </p>
+                <div className="mb-4 d-flex flex-wrap gap-1">
+                  <span className="badge bg-info text-dark">React Native</span>
+                  <span className="badge bg-warning text-dark">JavaScript</span>
+                  <span className="badge bg-success">REST APIs</span>
+                  <span className="badge bg-dark border border-light">Firebase</span>
+                </div>
+                <div className="d-flex gap-2 mt-auto">
+                  <a
+                    href="https://play.google.com/store/apps/details?id=com.nimmathi.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-primary btn-sm"
+                  >
+                    <i className="bi bi-google-play me-2"></i>View on Play Store
+                  </a>
+                </div>
+              </div>
+            </div>
+          </Tilt>
+        </div>
+
+        <div className="col-12 col-md-6 col-lg-5 mb-4" data-aos="fade-up">
           <Tilt perspective={1000} scale={1.05} transitionSpeed={1000} className="h-100">
             <div className="card shadow-lg border-0 h-100" style={{ background: 'rgba(255, 255, 255, 0.05)', backdropFilter: 'blur(5px)' }}>
               <img src="/Ecommerce.png" className="card-img-top" alt="E-commerce Project" style={{ height: '220px', objectFit: 'cover' }} />
@@ -41,7 +112,7 @@ const Projects = () => {
           </Tilt>
         </div>
 
-        <div className="col-12 col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+        <div className="col-12 col-md-6 col-lg-5 mb-4" data-aos="fade-up" data-aos-delay="100">
           <Tilt perspective={1000} scale={1.05} transitionSpeed={1000} className="h-100">
             <div className="card shadow-lg border-0 h-100" style={{ background: 'rgba(255, 255, 255, 0.05)', backdropFilter: 'blur(5px)' }}>
               <img src="Gold Prediction.png" className="card-img-top" alt="Gold Price Prediction" style={{ height: '220px', objectFit: 'cover' }} />
@@ -59,29 +130,6 @@ const Projects = () => {
                 <div className="d-flex gap-2 mt-auto">
                   <a href="https://ajay-gold-price-tracker.streamlit.app/" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm w-50">Live Demo</a>
                   <a href="https://github.com/Ajay4783/ajay-gold-bot" target="_blank" rel="noopener noreferrer" className="btn btn-outline-light btn-sm w-50">GitHub Code</a>
-                </div>
-              </div>
-            </div>
-          </Tilt>
-        </div>
-
-        <div className="col-12 col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
-          <Tilt perspective={1000} scale={1.05} transitionSpeed={1000} className="h-100">
-            <div className="card shadow-lg border-0 h-100" style={{ background: 'rgba(255, 255, 255, 0.05)', backdropFilter: 'blur(5px)' }}>
-              <img src="/AI_Image.png" className="card-img-top" alt="AI Interviewer" style={{ height: '220px', objectFit: 'cover' }} />
-              <div className="card-body d-flex flex-column">
-                <h5 className="card-title fw-bold text-light">AI Interviewer Pro</h5>
-                <p className="card-text text-light opacity-75 small">
-                  An intelligent mock interview platform designed to help candidates practice and improve their skills with real-time AI feedback.
-                </p>
-                <div className="mb-4">
-                  <span className="badge bg-info text-dark me-1">React.js</span>
-                  <span className="badge bg-dark border border-light me-1">AI / API</span>
-                  <span className="badge bg-light text-dark me-1">Vercel</span>
-                </div>
-                <div className="d-flex gap-2 mt-auto">
-                  <a href="https://ai-interviewer-pro-seven.vercel.app/" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm w-50">Live Demo</a>
-                  <a href="YOUR_AI_GITHUB_LINK_HERE" target="_blank" rel="noopener noreferrer" className="btn btn-outline-light btn-sm w-50">GitHub Code</a>
                 </div>
               </div>
             </div>

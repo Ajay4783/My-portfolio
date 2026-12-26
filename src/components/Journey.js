@@ -19,12 +19,13 @@ const Journey = () => {
                    style={{ width: '20px', height: '20px', left: '-22px', border: '4px solid #0f2027' }}></div>
               
               <div className="card shadow-sm border-0 p-4">
-                <span className="badge bg-primary mb-2 w-25">2026 - Present</span>
-                <h4 className="fw-bold text-light">Job Seeker & Freelancer</h4>
-                <h5 className="text-info">Full Stack Developer</h5>
+                <span className="badge bg-primary mb-2 w-auto">Aug 2026 – Present</span>
+                <h4 className="fw-bold text-light">Mobile Application Developer (Full-Time)</h4>
+                <h5 className="text-info">itboomi innovations, Tiruppur</h5>
                 <p className="mt-2 text-light opacity-75">
-                  Actively looking for full-time opportunities. Building advanced projects in 
-                  <strong> React JS, Django, and Python</strong> to showcase my skills.
+                  Built and shipped <strong>5+ live cross-platform React Native CLI apps</strong> (Android &amp; iOS). 
+                  Integrated REST APIs, Socket.IO, and Firebase (FCM &amp; Crashlytics), and managed Google Play Store 
+                  and Apple App Store / TestFlight releases.
                 </p>
               </div>
             </div>
@@ -34,12 +35,12 @@ const Journey = () => {
                    style={{ width: '20px', height: '20px', left: '-22px', border: '4px solid #0f2027' }}></div>
               
               <div className="card shadow-sm border-0 p-4">
-                <span className="badge bg-success mb-2 w-25">2025</span>
-                <h4 className="fw-bold text-light">Freelance Projects</h4>
-                <h5 className="text-info">Self-Paced Learning</h5>
+                <span className="badge bg-success mb-2 w-auto">May 2026 – Aug 2026</span>
+                <h4 className="fw-bold text-light">Software Developer Intern</h4>
+                <h5 className="text-info">itboomi innovations, Tiruppur</h5>
                 <p className="mt-2 text-light opacity-75">
-                  Developed a <strong>Multi-Category E-Commerce Site</strong> and a <strong>Gold Price Prediction Model</strong>. 
-                  Mastered frontend and backend integration.
+                  Developed responsive <strong>React Native UI screens</strong>, integrated REST APIs, debugged 
+                  production issues, and collaborated in agile team sprints.
                 </p>
               </div>
             </div>
@@ -49,12 +50,13 @@ const Journey = () => {
                    style={{ width: '20px', height: '20px', left: '-22px', border: '4px solid #0f2027' }}></div>
               
               <div className="card shadow-sm border-0 p-4">
-                <span className="badge bg-warning text-dark mb-2 w-25">2024</span>
-                <h4 className="fw-bold text-light">Python & Web Development</h4>
-                <h5 className="text-info">Certification Course</h5>
+                <span className="badge bg-warning text-dark mb-2 w-auto">2025</span>
+                <h4 className="fw-bold text-light">Python Full Stack Development</h4>
+                <h5 className="text-info">FITA Academy (Certification)</h5>
                 <p className="mt-2 text-light opacity-75">
-                  Started my coding journey. Learned <strong>Python, HTML, CSS, Bootstrap</strong>, 
-                  and database management fundamentals.
+                  Built full-stack web applications using <strong>Python, Django, FastAPI, React.js, and SQL databases</strong>. 
+                  Also earned Oracle Cloud Infrastructure (OCI) Foundations Associate and UiPath RPA Fundamentals 
+                  (Naan Mudhalvan) certifications.
                 </p>
               </div>
             </div>
@@ -64,12 +66,12 @@ const Journey = () => {
                    style={{ width: '20px', height: '20px', left: '-22px', border: '4px solid #0f2027' }}></div>
               
               <div className="card shadow-sm border-0 p-4">
-                <span className="badge bg-danger mb-2 w-25">2020 - 2023</span>
-                <h4 className="fw-bold text-light">B.Sc Information Technology</h4>
-                <h5 className="text-info">Bharathiar University</h5>
+                <span className="badge bg-danger mb-2 w-auto">2022 – 2025</span>
+                <h4 className="fw-bold text-light">B.Sc. Information Technology</h4>
+                <h5 className="text-info">A.G. Arts &amp; Science College (Affiliated with Bharathiar University)</h5>
                 <p className="mt-2 text-light opacity-75">
-                  Graduated with <strong>74.6%</strong>. Learned core computer science concepts, 
-                  C++, Java, and Software Engineering principles.
+                  Graduated with <strong>74.6%</strong>. Built a strong foundation in core computer science, 
+                  programming (Python, C++, Java), DBMS, and software engineering principles.
                 </p>
               </div>
             </div>

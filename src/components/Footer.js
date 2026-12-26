@@ -12,10 +12,10 @@ const Footer = () => {
           <a href="https://github.com/Ajay4783" target="_blank" rel="noopener noreferrer" className="text-light fs-4 hover-effect">
             <FaGithub />
           </a>
-          <a href="https://linkedin.com/in/YOUR_LINKEDIN_ID" target="_blank" rel="noopener noreferrer" className="text-light fs-4 hover-effect">
+          <a href="https://www.linkedin.com/in/ajay-python" target="_blank" rel="noopener noreferrer" className="text-light fs-4 hover-effect">
             <FaLinkedin />
           </a>
-          <a href="mailto:ajayajay2005vi@gmail.com" className="text-light fs-4 hover-effect">
+          <a href="mailto:ajay.me4783@gmail.com" className="text-light fs-4 hover-effect">
             <FaEnvelope />
           </a>
         </div>
